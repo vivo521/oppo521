@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>北京崇信博瑞 | 国际多式联运专家</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            background-color: #f4f7fc;
+            color: #1e2a3e;
+            line-height: 1.5;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .navbar {
+            background: #0b2b3b;
+            color: white;
+            padding: 18px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .nav-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .logo {
+            font-size: 1.2rem;
+            font-weight: bold;
+            line-height: 1.3;
+        }
+        .logo .cn {
+            display: block;
+            font-size: 1.2rem;
+        }
+        .logo .en {
+            display: block;
+            font-size: 0.8rem;
+            font-weight: normal;
+            opacity: 0.9;
+        }
+        .logo span {
+            color: #f5b042;
+        }
+        .nav-links {
+            display: flex;
+            gap: 28px;
+            align-items: center;
+        }
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        .nav-links a:hover {
+            color: #f5b042;
+        }
+        .lang-switch {
+            background: #f5b042;
+            color: #0b2b3b;
+            border: none;
+            padding: 6px 14px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-left: 10px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #f5b042;
+            color: #0b2b3b;
+            padding: 10px 24px;
+            border-radius: 40px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #0b2b3b, #1a4a60);
+            color: white;
+            padding: 80px 0;
+        }
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 16px;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin-bottom: 32px;
+        }
+        .hero-grid {
+            display: flex;
+            gap: 48px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .hero-text {
+            flex: 1;
+        }
+
+        section {
+            padding: 70px 0;
+        }
+        .section-title {
+            font-size: 2rem;
+            text-align: center;
+            margin-bottom: 12px;
+        }
+        .section-sub {
+            text-align: center;
+            color: #3a5a6e;
+            margin-bottom: 48px;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+        .card {
+            background: white;
+            padding: 28px;
+            border-radius: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        .card h3 {
+            margin-bottom: 12px;
+            color: #0b2b3b;
+        }
+
+        .region-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 16px;
+            background: white;
+            padding: 32px;
+            border-radius: 48px;
+        }
+        .region-tag {
+            background: #e7edf2;
+            padding: 8px 20px;
+            border-radius: 40px;
+            font-weight: 500;
+        }
+
+        .product-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            justify-content: center;
+        }
+        .product-item {
+            background: #fff2e2;
+            padding: 8px 20px;
+            border-radius: 40px;
+        }
+
+        .map-section {
+            background: linear-gradient(145deg, #eef2f5 0%, #ffffff 100%);
+        }
+        .map-container {
+            background: white;
+            border-radius: 32px;
+            padding: 24px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .map-container img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 20px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+        .map-caption {
+            margin-top: 20px;
+            font-size: 1rem;
+            color: #0b2b3b;
+            font-weight: 500;
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            flex-wrap: wrap;
+        }
+        .map-caption span {
+            background: #f5b04220;
+            padding: 6px 14px;
+            border-radius: 30px;
+        }
+
+        footer {
+            background: #0b2b3b;
+            color: #ccc;
+            text-align: center;
+            padding: 40px 0;
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+                margin-top: 12px;
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .map-caption {
+                flex-direction: column;
+                align-items: center;
+                gap: 10px;
+            }
+            .logo .en {
+                font-size: 0.7rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="navbar">
+    <div class="container nav-flex">
+        <div class="logo">
+            <div class="cn" data-cn="北京崇信博瑞进出口有限公司" data-en="Beijing Chongxin Borui">北京崇信博瑞进出口有限公司</div>
+            <div class="en" data-cn="Beijing Chongxin Borui Import and Export Co., Ltd." data-en="Import and Export Co., Ltd.">Import and Export Co., Ltd.</div>
+        </div>
+        <div style="display: flex; align-items: center;">
+            <div class="nav-links">
+                <a href="#home" data-cn="首页" data-en="Home">首页</a>
+                <a href="#about" data-cn="关于" data-en="About">关于</a>
+                <a href="#services" data-cn="服务" data-en="Services">服务</a>
+                <a href="#map" data-cn="中欧班列" data-en="China-Europe Railway">中欧班列</a>
+                <a href="#coverage" data-cn="覆盖区域" data-en="Coverage">覆盖区域</a>
+                <a href="#products" data-cn="核心产品" data-en="Products">核心产品</a>
+                <a href="#contact" data-cn="联系" data-en="Contact">联系</a>
+            </div>
+            <button class="lang-switch" id="langToggle">English</button>
+        </div>
+    </div>
+</div>
+
+<section id="home" class="hero">
+    <div class="container hero-grid">
+        <div class="hero-text">
+            <h1 data-cn="国际多式联运专家" data-en="International Multimodal Transport Expert">国际多式联运专家</h1>
+            <p data-cn="11年经验 · 中欧班列 · 铁/海/公一体化物流" data-en="11 Years Experience · China-Europe Railway · Rail/Sea/Road Integrated Logistics">11年经验 · 中欧班列 · 铁/海/公一体化物流</p>
+            <a href="#contact" class="btn" data-cn="获取运输方案 →" data-en="Get Transport Plan →">获取运输方案 →</a>
+        </div>
+        <div style="flex:1; text-align:center; font-size: 3rem;">🚂🚛🚢</div>
+    </div>
+</section>
+
+<section id="about">
+    <div class="container">
+        <h2 class="section-title" data-cn="关于我们" data-en="About Us">关于我们</h2>
+        <div class="section-sub" data-cn="连接全球货源与中国市场的专业桥梁" data-en="Professional Bridge Connecting Global Supply and China Market">连接全球货源与中国市场的专业桥梁</div>
+        <div style="max-width: 900px; margin: 0 auto; background: white; padding: 32px; border-radius: 32px;">
+            <p style="margin-bottom: 16px;" data-cn="北京崇信博瑞进出口有限公司，专注于" data-en="Beijing Chongxin Borui Import and Export Co., Ltd. focuses on ">北京崇信博瑞进出口有限公司，专注于<strong data-cn="国际贸易与跨境物流" data-en="International Trade & Cross-border Logistics">国际贸易与跨境物流</strong><span data-cn="两大核心领域。" data-en=" two core areas.">两大核心领域。</span></p>
+            <p data-cn="我们整合国内外物流运输、港口服务、代理服务等资源，为客户提供门到港、门到门的国际运输、报关及境内转运一站式解决方案。" data-en="We integrate domestic and international logistics, port services, agency services to provide door-to-port and door-to-door international transport, customs clearance and domestic transshipment one-stop solutions.">我们整合国内外物流运输、港口服务、代理服务等资源，为客户提供门到港、门到门的国际运输、报关及境内转运一站式解决方案。</p>
+            <p style="margin-top: 12px;" data-cn="凭借11年多式联运经验及中欧班列网络，我们保障每一笔交易安全、准时落地。" data-en="With 11 years of multimodal transport experience and China-Europe railway network, we ensure every transaction is safe and on time.">凭借11年多式联运经验及中欧班列网络，我们保障每一笔交易安全、准时落地。</p>
+        </div>
+    </div>
+</section>
+
+<section id="services" style="background:#eef2f5;">
+    <div class="container">
+        <h2 class="section-title" data-cn="我们的服务" data-en="Our Services">我们的服务</h2>
+        <div class="section-sub" data-cn="清关 · 国际运输 · 多式联运 · 自有仓储" data-en="Customs · Int'l Transport · Multimodal · Warehousing">清关 · 国际运输 · 多式联运 · 自有仓储</div>
+        <div class="grid-3">
+            <div class="card"><h3 data-cn="🚆 铁路运输" data-en="🚆 Rail Transport">🚆 铁路运输</h3><p data-cn="中欧班列核心承运，覆盖俄罗斯、中亚、欧洲全境，高效、准时、成本优化。" data-en="Core carrier of China-Europe Railway, covering Russia, Central Asia, Europe - efficient, punctual, cost-optimized.">中欧班列核心承运，覆盖俄罗斯、中亚、欧洲全境，高效、准时、成本优化。</p></div>
+            <div class="card"><h3 data-cn="🚢 海运运输" data-en="🚢 Sea Transport">🚢 海运运输</h3><p data-cn="圣彼得堡、新罗西斯克、符拉迪沃斯托克、沃斯托奇尼港等，全球收货。" data-en="St. Petersburg, Novorossiysk, Vladivostok, Vostochny Port - worldwide cargo acceptance.">圣彼得堡、新罗西斯克、符拉迪沃斯托克、沃斯托奇尼港等，全球收货。</p></div>
+            <div class="card"><h3 data-cn="🚛 公路运输" data-en="🚛 Road Transport">🚛 公路运输</h3><p data-cn="灵活直达，缩短时间，降低短驳成本，适合俄、白俄、中亚城市配送。" data-en="Flexible direct delivery, reduces time and transshipment cost, ideal for Russia, Belarus, Central Asia.">灵活直达，缩短时间，降低短驳成本，适合俄、白俄、中亚城市配送。</p></div>
+            <div class="card"><h3 data-cn="📦 清关 & 仓储" data-en="📦 Customs & Warehousing">📦 清关 & 仓储</h3><p data-cn="专业报关团队，自有及合作仓库，实现一站式门到门服务。" data-en="Professional customs team, owned & partner warehouses, one-stop door-to-door service.">专业报关团队，自有及合作仓库，实现一站式门到门服务。</p></div>
+            <div class="card"><h3 data-cn="🔍 供应商采购执行" data-en="🔍 Sourcing & Procurement">🔍 供应商采购执行</h3><p data-cn="在中国/俄罗斯寻找可靠供应商，采购、验货、代理执行一站式完成。" data-en="Find reliable suppliers in China/Russia, purchasing, inspection, agency execution.">在中国/俄罗斯寻找可靠供应商，采购、验货、代理执行一站式完成。</p></div>
+            <div class="card"><h3 data-cn="🌍 多式联运方案" data-en="🌍 Multimodal Solutions">🌍 多式联运方案</h3><p data-cn="铁海联运、公铁联运，为客户定制最低成本与时效组合路径。" data-en="Rail-sea, road-rail combined transport, customized cost-time efficient routes.">铁海联运、公铁联运，为客户定制最低成本与时效组合路径。</p></div>
+        </div>
+    </div>
+</section>
+
+<section id="map" class="map-section">
+    <div class="container">
+        <h2 class="section-title" data-cn="中欧班列 · 全球网络" data-en="China-Europe Railway · Global Network">中欧班列 · 全球网络</h2>
+        <div class="section-sub" data-cn="覆盖俄罗斯 · 中亚 · 欧洲主要枢纽" data-en="Covering Russia · Central Asia · Europe Major Hubs">覆盖俄罗斯 · 中亚 · 欧洲主要枢纽</div>
+        <div class="map-container">
+            <img src="map.png" alt="中欧班列路线图" onerror="this.onerror=null; this.src='https://placehold.co/1200x600/0b2b3b/white?text=China-Europe+Railway+Map';">
+            <div class="map-caption">
+                <span>📍 Moscow</span> <span>📍 St. Petersburg</span> <span>📍 Hamburg</span> <span>📍 Duisburg</span>
+                <span>📍 Alashankou</span> <span>📍 Khorgos</span> <span>🚂 China-Russia</span> <span>🚂 China-Central Asia</span>
+            </div>
+        </div>
+        <p style="text-align: center; margin-top: 24px; font-size: 0.9rem; color: #2c5a6e;" data-cn="⚓ 重点港口：沃斯托奇港 / 符拉迪沃斯托克 / 圣彼得堡 / 新罗西斯克" data-en="⚓ Key Ports: Vostochny / Vladivostok / St. Petersburg / Novorossiysk">⚓ 重点港口：沃斯托奇港 / 符拉迪沃斯托克 / 圣彼得堡 / 新罗西斯克</p>
+    </div>
+</section>
+
+<section id="coverage">
+    <div class="container">
+        <h2 class="section-title" data-cn="覆盖国家 & 区域" data-en="Coverage Countries & Regions">覆盖国家 & 区域</h2>
+        <div class="region-list">
+            <span class="region-tag">🇨🇳 China</span> <span class="region-tag">🇷🇺 Russia</span> <span class="region-tag">🇧🇾 Belarus</span>
+            <span class="region-tag">🇰🇿 Kazakhstan</span> <span class="region-tag">🇺🇿 Uzbekistan</span> <span class="region-tag">🇹🇲 Turkmenistan</span>
+            <span class="region-tag">🇰🇬 Kyrgyzstan</span> <span class="region-tag">🇦🇿 Azerbaijan</span> <span class="region-tag">🇪🇺 Europe</span>
+        </div>
+    </div>
+</section>
+
+<section id="products" style="background:#eef2f5;">
+    <div class="container">
+        <h2 class="section-title" data-cn="主营出口品类" data-en="Main Export Categories">主营出口品类</h2>
+        <div class="section-sub" data-cn="中国 → 俄罗斯 大宗商品供应链" data-en="China → Russia Commodity Supply Chain">中国 → 俄罗斯 大宗商品供应链</div>
+        <div class="product-list">
+            <span class="product-item">🌲 Timber (Birch/Fir/Pine)</span> <span class="product-item">📄 Paper (Kraft/White/Pulp)</span>
+            <span class="product-item">🌱 Peat Soil</span> <span class="product-item">🌾 Grain (Barley/Flaxseed/Linseed Oil)</span>
+            <span class="product-item">🍫 Food (Chocolate/Sparkling Wine/Candy/Frozen Vegetables)</span>
+        </div>
+        <div style="text-align: center; margin-top: 40px;">
+            <span class="region-tag">✅ Oversized Cargo</span> <span class="region-tag">✅ Full Container / LCL</span>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="container">
+        <h2 class="section-title" data-cn="成为合作伙伴" data-en="Become a Partner">成为合作伙伴</h2>
+        <div class="section-sub" data-cn="高效物流 · 可靠伙伴" data-en="Efficient Logistics · Reliable Partner">高效物流 · 可靠伙伴</div>
+        <div style="max-width: 700px; margin: 0 auto; background: white; padding: 32px; border-radius: 32px; text-align: center;">
+            <p>📞 <span data-cn="电话：" data-en="Tel: ">电话：</span>+86 13360882037</p>
+            <p>✉️ <span data-cn="邮箱：" data-en="Email: ">邮箱：</span>liangguozhong@cxbr.com.cn</p>
+            <p>📍 <span data-cn="地址：" data-en="Address: ">地址：</span>北京市石景山区八大处高科技园区西井路3号3号楼1284A<br>
+            <span style="font-size:0.9rem;">Rm 1284A, Building 3, No.3 Xijing Road, Eight High-Tech Park, Shijingshan District, Beijing</span></p>
+            <a href="#" class="btn" style="margin-top: 20px; display: inline-block;" data-cn="咨询报价" data-en="Request Quote">咨询报价</a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>© 2025 <span data-cn="北京崇信博瑞进出口有限公司" data-en="Beijing Chongxin Borui Import and Export Co., Ltd.">北京崇信博瑞进出口有限公司</span> | <span data-cn="国际多式联运专家" data-en="International Multimodal Transport Expert">国际多式联运专家</span></p>
+    </div>
+</footer>
+
+<script>
+    (function() {
+        let currentLang = 'cn';
+        const toggleBtn = document.getElementById('langToggle');
+
+        function updateLanguage(lang) {
+            document.querySelectorAll('[data-cn][data-en]').forEach(el => {
+                if (lang === 'en') {
+                    el.innerText = el.getAttribute('data-en');
+                } else {
+                    el.innerText = el.getAttribute('data-cn');
+                }
+            });
+            // 处理单独的公司英文名显示（特殊处理logo两行）
+            const logoCn = document.querySelector('.logo .cn');
+            const logoEn = document.querySelector('.logo .en');
+            if(logoCn) {
+                if(lang === 'en') {
+                    logoCn.innerText = logoCn.getAttribute('data-en') + " " + (logoEn ? logoEn.getAttribute('data-en') : '');
+                    if(logoEn) logoEn.innerText = '';
+                } else {
+                    logoCn.innerText = logoCn.getAttribute('data-cn');
+                    if(logoEn) logoEn.innerText = logoEn.getAttribute('data-cn');
+                }
+            }
+            toggleBtn.innerText = lang === 'cn' ? 'English' : '中文';
+        }
+
+        toggleBtn.addEventListener('click', () => {
+            currentLang = currentLang === 'cn' ? 'en' : 'cn';
+            updateLanguage(currentLang);
+        });
+        updateLanguage('cn');
+    })();
+</script>
+</body>
+</html>
